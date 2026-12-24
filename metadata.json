@@ -1,0 +1,6 @@
+{
+  "name": "Analisis Penginapan KL 2027",
+  "description": "Dashboard interaktif analisis penginapan, peta rute harian, dan simulasi pembagian kamar KKN Internasional Malaysia 40 untuk 20 orang di Kuala Lumpur (28–31 Januari 2027).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
